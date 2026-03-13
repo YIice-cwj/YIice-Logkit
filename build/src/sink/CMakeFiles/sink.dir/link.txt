@@ -1,0 +1,2 @@
+"D:\Program Files\mingw64\bin\ar.exe" qc E:\yiice_logkit\lib\libsink.a CMakeFiles/sink.dir/console_sink.cc.obj CMakeFiles/sink.dir/async_sink_decorator.cc.obj
+"D:\Program Files\mingw64\bin\ranlib.exe" E:\yiice_logkit\lib\libsink.a

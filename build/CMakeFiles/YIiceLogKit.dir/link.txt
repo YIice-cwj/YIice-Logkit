@@ -1,0 +1,3 @@
+"D:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\YIiceLogKit.dir/objects.a
+"D:\Program Files\mingw64\bin\ar.exe" qc CMakeFiles\YIiceLogKit.dir/objects.a @CMakeFiles\YIiceLogKit.dir\objects1.rsp
+"D:\Program Files\mingw64\bin\g++.exe" -g -shared -o E:\yiice_logkit\bin\libYIiceLogKit.dll -Wl,--out-implib,E:\yiice_logkit\lib\libYIiceLogKit.dll.a -Wl,--major-image-version,1,--minor-image-version,0 -Wl,--whole-archive CMakeFiles\YIiceLogKit.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\YIiceLogKit.dir\linkLibs.rsp

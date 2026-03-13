@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/yiice_logkit/build/cmake_install.cmake",
+		"E:/yiice_logkit/build/src/core/cmake_install.cmake",
+		"E:/yiice_logkit/build/src/utils/cmake_install.cmake",
+		"E:/yiice_logkit/build/src/formatter/cmake_install.cmake",
+		"E:/yiice_logkit/build/src/filter/cmake_install.cmake",
+		"E:/yiice_logkit/build/src/sink/cmake_install.cmake",
+		"E:/yiice_logkit/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

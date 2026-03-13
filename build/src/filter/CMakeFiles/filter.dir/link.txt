@@ -1,0 +1,2 @@
+"D:\Program Files\mingw64\bin\ar.exe" qc E:\yiice_logkit\lib\libfilter.a CMakeFiles/filter.dir/level_filter.cc.obj CMakeFiles/filter.dir/keyword_filter.cc.obj
+"D:\Program Files\mingw64\bin\ranlib.exe" E:\yiice_logkit\lib\libfilter.a

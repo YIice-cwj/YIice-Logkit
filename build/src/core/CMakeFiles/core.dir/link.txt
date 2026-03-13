@@ -1,0 +1,2 @@
+"D:\Program Files\mingw64\bin\ar.exe" qc E:\yiice_logkit\lib\libcore.a CMakeFiles/core.dir/base_logger.cc.obj CMakeFiles/core.dir/context.cc.obj
+"D:\Program Files\mingw64\bin\ranlib.exe" E:\yiice_logkit\lib\libcore.a

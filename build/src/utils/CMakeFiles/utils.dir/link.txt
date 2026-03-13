@@ -1,0 +1,2 @@
+"D:\Program Files\mingw64\bin\ar.exe" qc E:\yiice_logkit\lib\libutils.a CMakeFiles/utils.dir/time_utils.cc.obj CMakeFiles/utils.dir/file_utils.cc.obj CMakeFiles/utils.dir/str_utils.cc.obj CMakeFiles/utils.dir/ac_automaton.cc.obj
+"D:\Program Files\mingw64\bin\ranlib.exe" E:\yiice_logkit\lib\libutils.a

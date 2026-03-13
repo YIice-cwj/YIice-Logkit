@@ -1,0 +1,1 @@
+ E:/yiice_logkit/lib/libutils.a E:/yiice_logkit/lib/libformatter.a E:/yiice_logkit/lib/libsink.a E:/yiice_logkit/lib/libcore.a E:/yiice_logkit/lib/libfilter.a E:/yiice_logkit/lib/libsink.a E:/yiice_logkit/lib/libformatter.a E:/yiice_logkit/lib/libutils.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

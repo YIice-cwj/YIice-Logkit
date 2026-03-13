@@ -1,0 +1,98 @@
+[
+{
+  "directory": "E:/yiice_logkit/build/src/core",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/core.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\core.dir\\base_logger.cc.obj -c E:\\yiice_logkit\\src\\core\\base_logger.cc",
+  "file": "E:/yiice_logkit/src/core/base_logger.cc",
+  "output": "src/core/CMakeFiles/core.dir/base_logger.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/core",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/core.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\core.dir\\context.cc.obj -c E:\\yiice_logkit\\src\\core\\context.cc",
+  "file": "E:/yiice_logkit/src/core/context.cc",
+  "output": "src/core/CMakeFiles/core.dir/context.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/utils",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/utils.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\utils.dir\\time_utils.cc.obj -c E:\\yiice_logkit\\src\\utils\\time_utils.cc",
+  "file": "E:/yiice_logkit/src/utils/time_utils.cc",
+  "output": "src/utils/CMakeFiles/utils.dir/time_utils.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/utils",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/utils.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\utils.dir\\file_utils.cc.obj -c E:\\yiice_logkit\\src\\utils\\file_utils.cc",
+  "file": "E:/yiice_logkit/src/utils/file_utils.cc",
+  "output": "src/utils/CMakeFiles/utils.dir/file_utils.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/utils",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/utils.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\utils.dir\\str_utils.cc.obj -c E:\\yiice_logkit\\src\\utils\\str_utils.cc",
+  "file": "E:/yiice_logkit/src/utils/str_utils.cc",
+  "output": "src/utils/CMakeFiles/utils.dir/str_utils.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/utils",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/utils.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\utils.dir\\ac_automaton.cc.obj -c E:\\yiice_logkit\\src\\utils\\ac_automaton.cc",
+  "file": "E:/yiice_logkit/src/utils/ac_automaton.cc",
+  "output": "src/utils/CMakeFiles/utils.dir/ac_automaton.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/formatter",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/formatter.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\formatter.dir\\text_formatter.cc.obj -c E:\\yiice_logkit\\src\\formatter\\text_formatter.cc",
+  "file": "E:/yiice_logkit/src/formatter/text_formatter.cc",
+  "output": "src/formatter/CMakeFiles/formatter.dir/text_formatter.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/formatter",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/formatter.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\formatter.dir\\console_formatter.cc.obj -c E:\\yiice_logkit\\src\\formatter\\console_formatter.cc",
+  "file": "E:/yiice_logkit/src/formatter/console_formatter.cc",
+  "output": "src/formatter/CMakeFiles/formatter.dir/console_formatter.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/formatter",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/formatter.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\formatter.dir\\formatter_parse_token.cc.obj -c E:\\yiice_logkit\\src\\formatter\\formatter_parse_token.cc",
+  "file": "E:/yiice_logkit/src/formatter/formatter_parse_token.cc",
+  "output": "src/formatter/CMakeFiles/formatter.dir/formatter_parse_token.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/formatter",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/formatter.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\formatter.dir\\json_formatter.cc.obj -c E:\\yiice_logkit\\src\\formatter\\json_formatter.cc",
+  "file": "E:/yiice_logkit/src/formatter/json_formatter.cc",
+  "output": "src/formatter/CMakeFiles/formatter.dir/json_formatter.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/filter",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/filter.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\filter.dir\\level_filter.cc.obj -c E:\\yiice_logkit\\src\\filter\\level_filter.cc",
+  "file": "E:/yiice_logkit/src/filter/level_filter.cc",
+  "output": "src/filter/CMakeFiles/filter.dir/level_filter.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/filter",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/filter.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\filter.dir\\keyword_filter.cc.obj -c E:\\yiice_logkit\\src\\filter\\keyword_filter.cc",
+  "file": "E:/yiice_logkit/src/filter/keyword_filter.cc",
+  "output": "src/filter/CMakeFiles/filter.dir/keyword_filter.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/sink",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/sink.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\sink.dir\\console_sink.cc.obj -c E:\\yiice_logkit\\src\\sink\\console_sink.cc",
+  "file": "E:/yiice_logkit/src/sink/console_sink.cc",
+  "output": "src/sink/CMakeFiles/sink.dir/console_sink.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/src/sink",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/sink.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\sink.dir\\async_sink_decorator.cc.obj -c E:\\yiice_logkit\\src\\sink\\async_sink_decorator.cc",
+  "file": "E:/yiice_logkit/src/sink/async_sink_decorator.cc",
+  "output": "src/sink/CMakeFiles/sink.dir/async_sink_decorator.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/tests",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/test_async.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\test_async.dir\\test_async.cc.obj -c E:\\yiice_logkit\\tests\\test_async.cc",
+  "file": "E:/yiice_logkit/tests/test_async.cc",
+  "output": "tests/CMakeFiles/test_async.dir/test_async.cc.obj"
+},
+{
+  "directory": "E:/yiice_logkit/build/tests",
+  "command": "\"D:\\Program Files\\mingw64\\bin\\g++.exe\"  @CMakeFiles/test_log.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\test_log.dir\\test_log.cc.obj -c E:\\yiice_logkit\\tests\\test_log.cc",
+  "file": "E:/yiice_logkit/tests/test_log.cc",
+  "output": "tests/CMakeFiles/test_log.dir/test_log.cc.obj"
+}
+]
